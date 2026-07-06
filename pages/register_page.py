@@ -1,6 +1,6 @@
 from time import sleep
 from selenium.webdriver.common.by import By
-from Demo_Tricentis_Frameworks.pages.base_page import BasePage
+from pages.base_page import BasePage
 
 class RegisterPage(BasePage):
     register_link = (By.LINK_TEXT, "Register")
