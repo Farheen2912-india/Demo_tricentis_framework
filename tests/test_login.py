@@ -17,9 +17,9 @@ def test_invalid_login(setup_and_teardown):
     lp.enter_password("123")
     lp.click_login_button()'''
 
-from Demo_Tricentis_Frameworks.pages.login_page import LoginPage
+from pages.login_page import LoginPage
 import pytest
-from Demo_Tricentis_Frameworks.utilities import read_excel
+from utilities import read_excel
 
 @pytest.mark.smoke
 @pytest.mark.parametrize("username,password", read_excel.get_data())
