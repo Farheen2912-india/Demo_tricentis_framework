@@ -1,4 +1,4 @@
-from Demo_Tricentis_Frameworks.pages.register_page import RegisterPage
+from pages.register_page import RegisterPage
 import pytest
 
 def test_register_page(setup_and_teardown):
